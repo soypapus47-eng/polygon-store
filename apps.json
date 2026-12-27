@@ -1,0 +1,76 @@
+[
+ {
+  "nombre": "Nova Studio",
+  "categoria": "Herramientas",
+  "version": "1.8",
+  "versionCode": 9,
+  "paquete": "com.nova.studio",
+  "archivo": "Nova Studio_v1.8(9).apk",
+  "descripcion": "Crea apps con diseño, bloques y Java, y compila el APK en el teléfono.",
+  "capturas": [
+   "nova2.jpg",
+   "nova3.jpg",
+   "nova4.jpg",
+   "nova1.jpg",
+   "nova5.jpg"
+  ]
+ },
+ {
+  "nombre": "Vexel Pro",
+  "categoria": "Herramientas",
+  "version": "3.20.3",
+  "versionCode": 31,
+  "paquete": "com.vep.editor",
+  "archivo": "Vexel Pro_v3.20.3(31).apk",
+  "descripcion": "Editor de video con textos, keyframes y exportación MP4.",
+  "capturas": [
+   "vexel5.jpg",
+   "vexel1.jpg",
+   "vexel2.jpg",
+   "vexel3.jpg",
+   "vexel4.jpg"
+  ]
+ },
+ {
+  "nombre": "OfliGPT",
+  "categoria": "Herramientas",
+  "version": "3.0-symbolic",
+  "versionCode": 4,
+  "paquete": "com.ofligpt.app",
+  "archivo": "OfliGPT_v3.0-symbolic(4).apk",
+  "descripcion": "Asistente de chat con modo local.",
+  "capturas": [
+   "ofli3.jpg",
+   "ofli2.jpg",
+   "ofli1.jpg"
+  ]
+ },
+ {
+  "nombre": "Ragdoll Physics",
+  "categoria": "Juegos",
+  "version": "1.1.0",
+  "versionCode": 1,
+  "paquete": "com.ragdoll.physics",
+  "archivo": "Ragdoll Physics_v1.1.0(1).apk",
+  "descripcion": "Sandbox de disparos y físicas ragdoll.",
+  "capturas": [
+   "gore3.jpg",
+   "gore2.jpg",
+   "gore1.jpg"
+  ]
+ },
+ {
+  "nombre": "RetroDroid",
+  "categoria": "Juegos",
+  "version": "0.1",
+  "versionCode": 1,
+  "paquete": "app.retrodroid",
+  "archivo": "RetroDroid_v0.1(1).apk",
+  "descripcion": "Emulador de consolas clásicas.",
+  "capturas": [
+   "retro2.jpg",
+   "retro3.jpg",
+   "retro1.jpg"
+  ]
+ }
+]
